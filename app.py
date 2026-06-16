@@ -15,6 +15,7 @@ import logging
 import certifi
 from email.mime.text import MIMEText
 from email.mime.multipart import MIMEMultipart
+from email.utils import make_msgid, formatdate
 from datetime import datetime, timezone, timedelta
 
 import gspread
@@ -168,7 +169,10 @@ We look forward to helping you achieve your academic and career goals.
 
 Regards,
 NexGenU Team
-Email: nexgenu.technologies@gmail.com"""
+Email: nexgenu.technologies@gmail.com
+
+---
+To opt-out of future emails, simply reply to this email with the word "UNSUBSCRIBE"."""
 
 
 def build_html_email_body(name: str) -> str:
@@ -224,6 +228,7 @@ def build_html_email_body(name: str) -> str:
   <tr>
     <td style="background:#f8fafc;padding:20px 40px;border-top:1px solid #e2e8f0;">
       <p style="font-size:13px;color:#94a3b8;margin:0;">Regards,<br><strong style="color:#475569;">NexGenU Team</strong><br>📧 <a href="mailto:nexgenu.technologies@gmail.com" style="color:#6366f1;text-decoration:none;">nexgenu.technologies@gmail.com</a></p>
+      <p style="font-size:11px;color:#94a3b8;margin-top:16px;">To stop receiving these emails, please reply to this email with "UNSUBSCRIBE".</p>
     </td>
   </tr>
 </table>
@@ -239,6 +244,10 @@ def send_email(to_email: str, name: str) -> bool:
     msg["From"] = f"NexGenU <{GMAIL_ADDRESS}>"
     msg["To"] = to_email
     msg["Subject"] = subject
+    msg["Date"] = formatdate(localtime=True)
+    msg["Message-ID"] = make_msgid(domain=GMAIL_ADDRESS.split('@')[1] if '@' in GMAIL_ADDRESS else 'gmail.com')
+    msg["Reply-To"] = GMAIL_ADDRESS
+    msg["List-Unsubscribe"] = f"<mailto:{GMAIL_ADDRESS}?subject=Unsubscribe>"
     msg.attach(MIMEText(build_email_body(name), "plain"))
     msg.attach(MIMEText(build_html_email_body(name), "html"))
 
