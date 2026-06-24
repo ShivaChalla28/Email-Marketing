@@ -142,37 +142,68 @@ def is_valid_email(email: str) -> bool:
 
 def build_email_body(name: str) -> str:
     """Return the personalised plain-text email body."""
-    return f"""Hello {name},
+    return f"""NexGenU
 
-Thank you for your interest in NexGenU.
+AI-Powered Career Success Ecosystem
 
-NexGenU is an AI-Powered Career Success Ecosystem designed to help students succeed from their first year through placement and career growth.
+Hello {name},
 
-What you get:
+Thank you for joining NexGenU.
 
-• AI Career Guidance
-• Internship Opportunities
-• Placement Preparation
-• Government Job Preparation
-• Startup Support & Incubation
-• Hackathons & Innovation Challenges
-• Alumni Mentorship
-• Industry Skill Development
+We are delighted to welcome you to a community dedicated to helping students build successful careers through technology, mentorship, industry exposure, and career-focused opportunities.
 
-Complete your registration:
-{REGISTRATION_URL}
+At NexGenU, our mission is to bridge the gap between education and employment by providing students with the guidance, skills, and opportunities needed to thrive in today's competitive world.
 
-Join our official student WhatsApp community for updates, opportunities, internships, hackathons, and career guidance:
+### What You Get with NexGenU
+
+🤖 AI-Powered Career Guidance
+💼 Internship Opportunities
+🎯 Placement Preparation & Career Readiness
+📄 ATS-Friendly Resume Building
+🎤 Mock Interviews & Career Coaching
+🤝 Recruiter Connections & Hiring Opportunities
+🏛️ Government Job Preparation Support
+🚀 Startup & Entrepreneurship Support
+💡 Hackathons, Innovation Challenges & Competitions
+🎓 Alumni Mentorship & Professional Networking
+🛠️ Industry-Relevant Skill Development Programs
+🏆 Dedicated Placement Assistance & Career Support
+
+### Join Our Student Community
+
+Stay connected with fellow students and receive updates on internships, workshops, hackathons, career opportunities, and exclusive NexGenU announcements.
+
+📱 WhatsApp Community
 https://chat.whatsapp.com/LELSGg21pvw5b223CU9JKX?s=sh&p=a&mlu=4
 
-We look forward to helping you achieve your academic and career goals.
+### Exclusive Student Benefits
 
-Regards,
+📸 Follow NexGenU on Instagram and receive **50% OFF** on future course registrations.
+Instagram: https://www.instagram.com/nexgenu_/
+
+👥 Refer 10 students to join and follow the NexGenU community and receive an **additional 15% OFF** on your course registration.
+
+### How to Claim Your Benefits
+
+1. Follow NexGenU on Instagram.
+2. Join the WhatsApp Community.
+3. Refer 10 students to the NexGenU community.
+4. Share proof with our support team.
+5. Receive your discount benefits during enrollment.
+
+We are excited to support your academic, professional, and career growth journey.
+
+Thank you for choosing NexGenU.
+
+Best Regards,
+
 NexGenU Team
-Email: nexgenu.technologies@gmail.com
+AI-Powered Career Success Ecosystem
+📧 nexgenu.technologies@gmail.com
 
----
-To opt-out of future emails, simply reply to this email with the word "UNSUBSCRIBE"."""
+Empowering Students. Building Careers. Creating Futures.
+
+If you no longer wish to receive emails from NexGenU, simply reply with "UNSUBSCRIBE"."""
 
 
 def build_html_email_body(name: str) -> str:
@@ -192,43 +223,74 @@ def build_html_email_body(name: str) -> str:
     <td style="padding:32px 40px;">
       <p style="font-size:16px;color:#1e293b;">Hello <strong>{name}</strong>,</p>
       <p style="font-size:15px;color:#475569;line-height:1.7;">
-        Thank you for your interest in <strong>NexGenU</strong>.
+        Thank you for joining <strong>NexGenU</strong>.
       </p>
       <p style="font-size:15px;color:#475569;line-height:1.7;">
-        NexGenU is an AI-Powered Career Success Ecosystem designed to help students succeed from their first year through placement and career growth.
+        We are delighted to welcome you to a community dedicated to helping students build successful careers through technology, mentorship, industry exposure, and career-focused opportunities.
       </p>
-      <p style="font-size:15px;color:#475569;line-height:1.7;font-weight:600;">
-        What you get:
+      <p style="font-size:15px;color:#475569;line-height:1.7;">
+        At NexGenU, our mission is to bridge the gap between education and employment by providing students with the guidance, skills, and opportunities needed to thrive in today's competitive world.
       </p>
-      <ul style="font-size:15px;color:#475569;line-height:2;">
-        <li>🤖 AI Career Guidance</li>
+      
+      <p style="font-size:16px;color:#1e293b;line-height:1.7;font-weight:600;margin-top:24px;">
+        What You Get with NexGenU
+      </p>
+      <ul style="font-size:15px;color:#475569;line-height:2;padding-left:20px;">
+        <li>🤖 AI-Powered Career Guidance</li>
         <li>💼 Internship Opportunities</li>
-        <li>🎯 Placement Preparation</li>
-        <li>🏛️ Government Job Preparation</li>
-        <li>🚀 Startup Support &amp; Incubation</li>
-        <li>💡 Hackathons &amp; Innovation Challenges</li>
-        <li>🎓 Alumni Mentorship</li>
-        <li>🛠️ Industry Skill Development</li>
+        <li>🎯 Placement Preparation &amp; Career Readiness</li>
+        <li>📄 ATS-Friendly Resume Building</li>
+        <li>🎤 Mock Interviews &amp; Career Coaching</li>
+        <li>🤝 Recruiter Connections &amp; Hiring Opportunities</li>
+        <li>🏛️ Government Job Preparation Support</li>
+        <li>🚀 Startup &amp; Entrepreneurship Support</li>
+        <li>💡 Hackathons, Innovation Challenges &amp; Competitions</li>
+        <li>🎓 Alumni Mentorship &amp; Professional Networking</li>
+        <li>🛠️ Industry-Relevant Skill Development Programs</li>
+        <li>🏆 Dedicated Placement Assistance &amp; Career Support</li>
       </ul>
-      <div style="text-align:center;margin:28px 0;">
-        <a href="{REGISTRATION_URL}" style="background:linear-gradient(135deg,#6C63FF,#3B82F6);color:#fff;padding:14px 36px;border-radius:8px;text-decoration:none;font-size:16px;font-weight:600;display:inline-block;">Complete Your Registration →</a>
-      </div>
+
       <div style="background:#f0fdf4;border:1px solid #bbf7d0;border-radius:8px;padding:20px;margin:24px 0;">
-        <p style="font-size:15px;color:#166534;margin:0 0 10px;font-weight:600;">📱 Join Our WhatsApp Community</p>
+        <p style="font-size:15px;color:#166534;margin:0 0 10px;font-weight:600;">📱 Join Our Student Community</p>
         <p style="font-size:14px;color:#475569;margin:0 0 14px;line-height:1.6;">
-          Get updates, opportunities, internships, hackathons, and career guidance directly on WhatsApp.
+          Stay connected with fellow students and receive updates on internships, workshops, hackathons, career opportunities, and exclusive NexGenU announcements.
         </p>
-        <a href="https://chat.whatsapp.com/LELSGg21pvw5b223CU9JKX?s=sh&amp;p=a&amp;mlu=4" style="background:#25D366;color:#fff;padding:12px 28px;border-radius:8px;text-decoration:none;font-size:14px;font-weight:600;display:inline-block;">Join WhatsApp Group →</a>
+        <a href="https://chat.whatsapp.com/LELSGg21pvw5b223CU9JKX?s=sh&amp;p=a&amp;mlu=4" style="background:#25D366;color:#fff;padding:12px 28px;border-radius:8px;text-decoration:none;font-size:14px;font-weight:600;display:inline-block;">Join WhatsApp Community →</a>
       </div>
+
+      <p style="font-size:16px;color:#1e293b;line-height:1.7;font-weight:600;margin-top:24px;">
+        Exclusive Student Benefits
+      </p>
+      <ul style="font-size:15px;color:#475569;line-height:2;padding-left:20px;">
+        <li>📸 Follow NexGenU on Instagram and receive <strong>50% OFF</strong> on future course registrations.<br>
+        Instagram: <a href="https://www.instagram.com/nexgenu_/" style="color:#6366f1;text-decoration:none;">https://www.instagram.com/nexgenu_/</a></li>
+        <li>👥 Refer 10 students to join and follow the NexGenU community and receive an <strong>additional 15% OFF</strong> on your course registration.</li>
+      </ul>
+
+      <p style="font-size:16px;color:#1e293b;line-height:1.7;font-weight:600;margin-top:24px;">
+        How to Claim Your Benefits
+      </p>
+      <ol style="font-size:15px;color:#475569;line-height:2;padding-left:20px;">
+        <li>Follow NexGenU on Instagram.</li>
+        <li>Join the WhatsApp Community.</li>
+        <li>Refer 10 students to the NexGenU community.</li>
+        <li>Share proof with our support team.</li>
+        <li>Receive your discount benefits during enrollment.</li>
+      </ol>
+
+      <p style="font-size:15px;color:#475569;line-height:1.7;margin-top:24px;">
+        We are excited to support your academic, professional, and career growth journey.
+      </p>
       <p style="font-size:15px;color:#475569;line-height:1.7;">
-        We look forward to helping you achieve your academic and career goals.
+        Thank you for choosing NexGenU.
       </p>
     </td>
   </tr>
   <tr>
     <td style="background:#f8fafc;padding:20px 40px;border-top:1px solid #e2e8f0;">
-      <p style="font-size:13px;color:#94a3b8;margin:0;">Regards,<br><strong style="color:#475569;">NexGenU Team</strong><br>📧 <a href="mailto:nexgenu.technologies@gmail.com" style="color:#6366f1;text-decoration:none;">nexgenu.technologies@gmail.com</a></p>
-      <p style="font-size:11px;color:#94a3b8;margin-top:16px;">To stop receiving these emails, please reply to this email with "UNSUBSCRIBE".</p>
+      <p style="font-size:13px;color:#94a3b8;margin:0;">Best Regards,<br><strong style="color:#475569;">NexGenU Team</strong><br>AI-Powered Career Success Ecosystem<br>📧 <a href="mailto:nexgenu.technologies@gmail.com" style="color:#6366f1;text-decoration:none;">nexgenu.technologies@gmail.com</a></p>
+      <p style="font-size:13px;color:#64748b;margin-top:10px;font-style:italic;">Empowering Students. Building Careers. Creating Futures.</p>
+      <p style="font-size:11px;color:#94a3b8;margin-top:16px;">If you no longer wish to receive emails from NexGenU, simply reply with "UNSUBSCRIBE".</p>
     </td>
   </tr>
 </table>
