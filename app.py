@@ -3,6 +3,8 @@ NexGenU – Google Sheets-Based Automated Email Outreach System
 =============================================================
 Reads student leads from a Google Sheet, sends personalised welcome
 emails via Gmail SMTP, updates status in the sheet, and shows a dashboard.
+
+Last updated: 2026-06-24
 """
 
 import os
@@ -300,7 +302,7 @@ def build_html_email_body(name: str) -> str:
 
 def send_email(to_email: str, name: str) -> bool:
     """Send a personalised welcome email via Gmail SMTP with retries."""
-    subject = "Welcome to NexGenU – Start Your Career Journey Today"
+    subject = "Welcome to NexGenU – Your AI-Powered Career Journey Starts Now 🚀"
 
     msg = MIMEMultipart("alternative")
     msg["From"] = f"NexGenU <{GMAIL_ADDRESS}>"
